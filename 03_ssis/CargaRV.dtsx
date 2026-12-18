@@ -1,0 +1,14 @@
+<?xml version="1.0"?>
+<DTS:Executable xmlns:DTS="www.microsoft.com/SqlServer/Dts"
+ DTS:refId="Package" DTS:CreationName="Microsoft.Package" DTS:ExecutableType="Microsoft.Package"
+ DTS:ObjectName="CargaRV" DTS:PackageType="5" DTS:VersionBuild="1" DTS:VersionMajor="1"
+ DTS:VersionMinor="0">
+ <DTS:Property DTS:Name="PackageFormatVersion">8</DTS:Property>
+ <DTS:Variables>
+  <DTS:Variable DTS:Namespace="User" DTS:ObjectName="PeriodoRef" DTS:DataType="7">
+   <DTS:VariableValue>2026-11-01</DTS:VariableValue>
+  </DTS:Variable>
+ </DTS:Variables>
+ <DTS:Executables />
+ <DTS:DesignTimeProperties><![CDATA[<Objects><Package design-time-name="CargaRV"><LayoutInfo><GraphLayout /></LayoutInfo></Package></Objects>]]></DTS:DesignTimeProperties>
+</DTS:Executable>
